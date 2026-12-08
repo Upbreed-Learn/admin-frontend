@@ -48,6 +48,10 @@ const ROUTES = [
     path: '/1-1-sessions',
     label: '1-1 Sessions',
   },
+  {
+    path: '/waitlist',
+    label: 'Waitlist',
+  },
 ];
 
 const Sidebar = () => {
@@ -209,6 +213,25 @@ const Sidebar = () => {
                       'grid-area-stack transition-opacity',
                       pathname === '/1-1-sessions' && 'opacity-0',
                       pathname !== '/1-1-sessions' && 'group-hover:!opacity-0',
+                    )}
+                  />
+                </div>
+              )}
+              {route.path === '/waitlist' && (
+                <div className="grid-stack grid">
+                  <Edit4
+                    stroke={'#737373'}
+                    className={cn(
+                      'grid-area-stack transition-opacity',
+                      pathname === '/waitlist' && 'opacity-100',
+                      pathname !== '/waitlist' && 'group-hover:!opacity-100',
+                    )}
+                  />
+                  <Edit4
+                    className={cn(
+                      'grid-area-stack transition-opacity',
+                      pathname === '/waitlist' && 'opacity-0',
+                      pathname !== '/waitlist' && 'group-hover:!opacity-0',
                     )}
                   />
                 </div>

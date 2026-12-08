@@ -17,6 +17,7 @@ import ErrorPage from './ErrorPage';
 import Categories from './categories';
 import Payouts from './payouts';
 import Settings from './settings';
+import Waitlist from './waitlist';
 
 const router = createBrowserRouter([
   {
@@ -61,6 +62,10 @@ const router = createBrowserRouter([
       {
         path: '/payouts',
         element: <Payouts />,
+      },
+      {
+        path: '/waitlist',
+        element: <Waitlist />,
       },
       {
         path: '/instructors',
