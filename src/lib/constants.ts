@@ -76,6 +76,8 @@ export type CategoryType = {
 };
 
 export type CourseDetailsType = {
+  /** Admins only: how the course is sold. */
+  pricing?: import('@/projects/details/sales').Pricing;
   id: string;
   thumbnail: string;
   title: string;

@@ -40,6 +40,7 @@ import EditingWarningDialog from '../../components/editing-warning';
 import { useGetCategories, useGetCourse } from '@/queries/hooks';
 import { MUTATIONS, QUERIES } from '@/queries';
 import DeleteDialog from '@/components/delete-dialog';
+import CourseSales from './sales';
 import useSendRequest from '@/lib/hooks/useSendRequest';
 
 const UpdateProject = () => {
@@ -571,6 +572,7 @@ const InstructorDetails = (props: {
           </div>
         </form>
       </Form>
+      <CourseSales courseId={+id!!} pricing={courseData?.pricing} />
     </>
   );
 };
