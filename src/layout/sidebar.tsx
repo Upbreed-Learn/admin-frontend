@@ -41,6 +41,10 @@ const ROUTES = [
     label: 'Instructors',
   },
   {
+    path: '/create-review',
+    label: 'Creator courses',
+  },
+  {
     path: '/blog',
     label: 'Blog',
   },
@@ -174,6 +178,25 @@ const Sidebar = () => {
                       'grid-area-stack transition-opacity',
                       pathname === '/instructors' && 'opacity-0',
                       pathname !== '/instructors' && 'group-hover:!opacity-0',
+                    )}
+                  />
+                </div>
+              )}
+              {route.path === '/create-review' && (
+                <div className="grid-stack grid">
+                  <CalendarCheck
+                    stroke={'#737373'}
+                    className={cn(
+                      'grid-area-stack transition-opacity',
+                      pathname === '/create-review' && 'opacity-100',
+                      pathname !== '/create-review' && 'group-hover:!opacity-100',
+                    )}
+                  />
+                  <CalendarCheck
+                    className={cn(
+                      'grid-area-stack transition-opacity',
+                      pathname === '/create-review' && 'opacity-0',
+                      pathname !== '/create-review' && 'group-hover:!opacity-0',
                     )}
                   />
                 </div>

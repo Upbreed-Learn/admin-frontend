@@ -18,6 +18,7 @@ import Categories from './categories';
 import Payouts from './payouts';
 import Settings from './settings';
 import Waitlist from './waitlist';
+import CreatorReview from './creators';
 
 const router = createBrowserRouter([
   {
@@ -62,6 +63,10 @@ const router = createBrowserRouter([
       {
         path: '/payouts',
         element: <Payouts />,
+      },
+      {
+        path: '/create-review',
+        element: <CreatorReview />,
       },
       {
         path: '/waitlist',
