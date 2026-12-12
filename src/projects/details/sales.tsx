@@ -136,7 +136,7 @@ export default function CourseSales({ courseId, pricing }: { courseId: number; p
           </div>
           <p className="text-[13px] text-[#5E6B63]">
             The early-bird price shows until that moment, then the regular price takes over by itself. Leave the early-bird boxes empty for no early bird.
-            {pricing && !pricing.usdCheckoutOn && ' Paying in dollars is off until Paystack approves USD, so for now everyone pays in naira.'}
+            {pricing && !pricing.usdCheckoutOn && ' Paying in dollars is off until USD cards are switched on for the payment account, so for now everyone pays in naira.'}
           </p>
         </>
       )}
